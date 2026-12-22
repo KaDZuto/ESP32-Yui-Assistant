@@ -344,4 +344,4 @@ ESP-Skainet - официальный фреймворк от Espressif для г
 
 ## Лицензия
 
-MIT License - используйте, модифицируйте и распространяйте свободно.
+MITNC-1.0 (MIT + NO CLAUDE) — см. [LICENSE](LICENSE). Используйте, модифицируйте и распространяйте свободно, кроме Excluded Parties (Anthropic, PBC и связанных с ней).
